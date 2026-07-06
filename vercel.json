@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "api/chat.py": {
+      "memory": 512,
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/static/$1" }
+  ]
+}
